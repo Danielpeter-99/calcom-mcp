@@ -88,6 +88,8 @@ The server currently provides the following tools for LLM interaction:
 [![FastMCP](https://img.shields.io/badge/FastMCP-Framework-8A2BE2?logo=fastapi&logoColor=white)](https://github.com/jlowin/fastmcp)  
 [![Cal.com API](https://img.shields.io/badge/Cal.com%20API-v2-00B8A9?logo=google-calendar&logoColor=white)](https://cal.com/docs/api-reference/v2/introduction)  
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/Danielpeter-99/calcom-mcp)](https://archestra.ai/mcp-catalog/danielpeter-99__calcom-mcp)
+
 
 ## Important Security Note
 
